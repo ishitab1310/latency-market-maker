@@ -159,6 +159,19 @@ analysis/results/
 ```
 
 ---
+## Example Results
+
+### Latency vs Market Maker Profitability
+
+![Latency vs Profit](analysis/results/latency_vs_pnl.png)
+
+### Market Maker PnL
+
+![PnL](analysis/results/pnl.png)
+
+### Inventory Over Time
+
+![Inventory](analysis/results/inventory.png)
 
 ## Latency Experiment
 
