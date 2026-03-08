@@ -169,9 +169,7 @@ analysis/results/
 
 ![PnL](analysis/results/pnl.png)
 
-### Inventory Over Time
 
-![Inventory](analysis/results/inventory.png)
 
 ## Latency Experiment
 
